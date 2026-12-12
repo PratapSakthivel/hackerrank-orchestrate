@@ -1,0 +1,8 @@
+{
+  "cases_processed": 500,
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "tool_calls": 4000,
+  "duration_seconds": 3.871
+}
